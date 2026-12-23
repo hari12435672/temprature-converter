@@ -1,0 +1,8 @@
+{
+  "name": "Temperature Converter",
+  "description": "A calm, zero-dependency Celsius and Fahrenheit converter with instant results, conversion formulas, and quick presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
